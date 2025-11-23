@@ -1,0 +1,45 @@
+users = ['talha', 'mubeen', 10]
+print(users[0], users[1])
+print(users[0:3])
+print(users[-2])
+users.append("elsa")
+print(users)
+users += ['muhammad']
+print(users)
+users.insert(0, 'muhammad')
+print(users)
+users[0:4] = ['john', 'dave', 'sara']
+print(users)
+users.remove('muhammad')
+print(users)
+print(users.pop())
+print(users)
+del users[1]
+print(users)
+users += ['JOHN', '110', 'ali']
+print(users)
+users.sort()
+print(users)
+users.sort(key=str.lower)
+print(users)
+nums = [5, 3, 8, 1, 4]
+print(nums)
+nums.reverse()
+print(nums)
+nums.sort(reverse=True)
+print(nums)
+print(sorted(nums, reverse=True))
+print(nums)
+# tuples
+mytuple = (10, 20, 30, 10)
+print(mytuple)
+print(type(mytuple))
+newlist = list(mytuple)
+newlist.append(40)
+newtuple = tuple(newlist)
+print(newtuple)
+print(mytuple.count(10))
+(one, two, *hey) = mytuple
+print(one)
+print(two)
+print(hey)
